@@ -1,1 +1,1 @@
-[Lesson8](https://drive.google.com/drive/folders/1ugHS-PJOIF5_p3oOhoOwnew4qYTU3WEU)
+[08 Системы контроля версий.pdf](https://github.com/Nata130970/Test7/files/8141028/08.pdf)
